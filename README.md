@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/codadrija/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/codadrija/leetcode_solutions/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/codadrija/leetcode_solutions/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3853-merge-close-characters](https://github.com/codadrija/leetcode_solutions/tree/master/3853-merge-close-characters) |
 ## String
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/codadrija/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/codadrija/leetcode_solutions/tree/master/3852-smallest-pair-with-different-frequencies) |
 ## Binary Search
 |  |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/codadrija/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,9 +60,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/codadrija/leetcode_solutions/tree/master/3852-smallest-pair-with-different-frequencies) |
 ## Simulation
 |  |
 | ------- |
 | [3853-merge-close-characters](https://github.com/codadrija/leetcode_solutions/tree/master/3853-merge-close-characters) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

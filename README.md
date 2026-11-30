@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/codadrija/leetcode_solutions/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/codadrija/leetcode_solutions/tree/master/0007-reverse-integer) |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/codadrija/leetcode_solutions/tree/master/0507-perfect-number) |
 ## Recursion
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/codadrija/leetcode_solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/codadrija/leetcode_solutions/tree/master/3852-smallest-pair-with-different-frequencies) |
 ## Binary Search
 |  |
@@ -77,4 +79,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/codadrija/leetcode_solutions/tree/master/0169-majority-element) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/codadrija/leetcode_solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
